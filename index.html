@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .calculator{
+        display: flex;
+        flex-direction: column;
+        gap:5px;
+        justify-content: center;
+        align-items: center;
+        
+        
+        }
+        .btn{
+        display: flex;
+        flex-direction: column;
+        gap:1px;
+        padding: 10px;
+        border-radius: 10px;
+        align-items: center;
+        justify-content: center;
+        width: fit-content;
+        }
+        #affiche{
+       
+        height: 25px;
+        background-color: white;
+        border: none;
+        box-shadow: 0px 0px 4px 2px darkgray;
+        border-radius: 10px;
+        text-align: center;
+        font-weight: bold;
+        }
+        .nomber{
+        display: flex;
+        width: 25%;
+        border-radius: 10px;
+        padding: 20px;
+        background-color: bisque;
+        flex-wrap: wrap;
+        gap:20px;
+        justify-content: center;
+        position: relative;
+        }
+        button{
+        padding: 10px;
+        background-color: blue;
+        border: none;
+        border-radius: 8px;
+        color:white;
+        font-weight: bold;
+        box-shadow: 0px 0px 4px 2px darkgray;
+
+        
+        }
+        h1{
+        color:rgb(133, 57, 4);
+        text-shadow: 1px 1px 1px red;
+        }
+        .red{
+            background-color: red;
+        }
+        .reed{
+            background-color: rgb(209, 78, 78);
+            
+        }
+        .green{
+            background-color: green;
+            
+            
+        }
+        .op{
+        background-color: cadetblue;
+        
+    }
+    .affiche{
+    background-color: blueviolet;
+    width: 28%;
+    text-align: center;
+    padding: 20px 0px;
+    border-radius: 10px;
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <h1>CALCULATOR</h1>
+          <div class="affiche">  <input type="text" name=""  disabled id="affiche"></div>
+            <div class="btn">
+                <div class="nomber"></div>
+                
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
